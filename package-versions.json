@@ -1,4 +1,5 @@
 {
   "@infomaniak-design-system/tokens": "0.6.2-rc.1791354844179",
-  "@infomaniak-design-system/svg-assets": "0.0.37"
+  "@infomaniak-design-system/svg-assets": "0.0.37",
+  "@infomaniak-design-system/fonts": "0.1.1"
 }

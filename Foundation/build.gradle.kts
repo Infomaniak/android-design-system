@@ -10,6 +10,7 @@ plugins {
 kotlin {
     android {
         namespace = "com.infomaniak.designsystem.core"
+        androidResources { enable = true }
     }
 
     sourceSets {
