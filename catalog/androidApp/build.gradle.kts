@@ -28,6 +28,8 @@ android {
     buildFeatures {
         compose = true
     }
+
+    androidResources { noCompress += "ttf" }
 }
 
 dependencies {
