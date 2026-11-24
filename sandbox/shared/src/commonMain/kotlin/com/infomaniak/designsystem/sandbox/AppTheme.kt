@@ -19,6 +19,7 @@ fun AppTheme(
     ) {
         MaterialTheme(
             colorScheme = esdsTheme.materialColorScheme,
+            typography = esdsTheme.materialTypography,
             content = content,
         )
     }
