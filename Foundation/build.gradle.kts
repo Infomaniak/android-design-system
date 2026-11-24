@@ -1,3 +1,5 @@
+import org.gradle.language.jvm.tasks.ProcessResources
+
 plugins {
     alias(libs.plugins.kotlin.multiplatform)
     alias(libs.plugins.android.kotlin.multiplatform.library)
@@ -10,6 +12,7 @@ plugins {
 kotlin {
     android {
         namespace = "com.infomaniak.designsystem.core"
+        androidResources { enable = true }
     }
 
     sourceSets {
@@ -17,4 +20,8 @@ kotlin {
             implementation(project(":PrimitiveTokens"))
         }
     }
+}
+
+tasks.named<ProcessResources>("jvmProcessResources") {
+    from("src/androidMain/res/font")
 }
