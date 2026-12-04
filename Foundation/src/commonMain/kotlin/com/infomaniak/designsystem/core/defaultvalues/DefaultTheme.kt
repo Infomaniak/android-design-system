@@ -1,6 +1,7 @@
 package com.infomaniak.designsystem.core.defaultvalues
 
 import com.infomaniak.designsystem.core.defaultvalues.material.DefaultColorScheme
+import com.infomaniak.designsystem.core.defaultvalues.material.DefaultTypography
 import com.infomaniak.designsystem.core.theme.EsdsTheme
 
 val DefaultTheme: EsdsTheme.Values = EsdsTheme.Values(
@@ -10,4 +11,5 @@ val DefaultTheme: EsdsTheme.Values = EsdsTheme.Values(
     opacity = DefaultOpacityTokens,
     materialColorScheme = DefaultColorScheme,
     extendedColorScheme = DefaultExtendedColorScheme,
+    materialTypography = DefaultTypography,
 )
