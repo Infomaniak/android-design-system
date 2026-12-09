@@ -6,6 +6,7 @@ package com.infomaniak.designsystem.core.theme
 
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Typography
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.ProvidableCompositionLocal
@@ -50,5 +51,25 @@ object EsdsTheme {
         val spacing: SpacingTokens = DefaultTheme.spacing,
         val radius: RadiusTokens = DefaultTheme.radius,
         val opacity: OpacityTokens = DefaultTheme.opacity,
-    )
+        val materialTypography: Typography = DefaultTheme.materialTypography,
+    ) {
+        // Keeps the pre-typography JVM signatures for consumers compiled against an older Foundation.
+        @Deprecated("Kept for binary compatibility", level = DeprecationLevel.HIDDEN)
+        constructor(
+            materialColorScheme: ColorScheme = DefaultTheme.materialColorScheme,
+            extendedColorScheme: ExtendedColorScheme = DefaultTheme.extendedColorScheme,
+            icon: IconTokens = DefaultTheme.icon,
+            spacing: SpacingTokens = DefaultTheme.spacing,
+            radius: RadiusTokens = DefaultTheme.radius,
+            opacity: OpacityTokens = DefaultTheme.opacity,
+        ) : this(
+            materialColorScheme = materialColorScheme,
+            extendedColorScheme = extendedColorScheme,
+            icon = icon,
+            spacing = spacing,
+            radius = radius,
+            opacity = opacity,
+            materialTypography = DefaultTheme.materialTypography,
+        )
+    }
 }
