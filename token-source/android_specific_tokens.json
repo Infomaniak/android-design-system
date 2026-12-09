@@ -21,6 +21,24 @@
             "$collectionName": "Theme",
             "$value": "{Extended Colors.Dataviz.On Pink}"
           },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Pink Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Pink Variant}"
+          },
           "Dataviz Container": {
             "$scopes": [
               "ALL_SCOPES"
@@ -58,286 +76,6 @@
             "$value": "{Extended Colors.Dataviz.On Pink Container Variant}"
           }
         },
-        "Blue": {
-          "Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Blue}"
-          },
-          "On Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Blue}"
-          },
-          "Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Blue Container}"
-          },
-          "On Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Blue Container}"
-          },
-          "Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Blue Container Variant}"
-          },
-          "On Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Blue Container Variant}"
-          }
-        },
-        "Emerald": {
-          "Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Emerald}"
-          },
-          "On Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Emerald}"
-          },
-          "Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Emerald Container}"
-          },
-          "On Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Emerald Container}"
-          },
-          "Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Emerald Container Variant}"
-          },
-          "On Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Emerald Container Variant}"
-          }
-        },
-        "Orange": {
-          "Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Orange}"
-          },
-          "On Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Orange}"
-          },
-          "Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Orange Container}"
-          },
-          "On Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Orange Container}"
-          },
-          "Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Orange Container Variant}"
-          },
-          "On Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Orange Container Variant}"
-          }
-        },
-        "Citrus": {
-          "Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Citrus}"
-          },
-          "On Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Citrus}"
-          },
-          "Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Citrus Container}"
-          },
-          "On Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Citrus Container}"
-          },
-          "Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Citrus Container Variant}"
-          },
-          "On Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Citrus Container Variant}"
-          }
-        },
-        "Purple": {
-          "Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Purple}"
-          },
-          "On Dataviz": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Purple}"
-          },
-          "Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Purple Container}"
-          },
-          "On Dataviz Container": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Purple Container}"
-          },
-          "Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Purple Container Variant}"
-          },
-          "On Dataviz Container Variant": {
-            "$scopes": [
-              "ALL_SCOPES"
-            ],
-            "$type": "color",
-            "$libraryName": "",
-            "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Purple Container Variant}"
-          }
-        },
         "Yellow": {
           "Dataviz": {
             "$scopes": [
@@ -356,6 +94,24 @@
             "$libraryName": "",
             "$collectionName": "Theme",
             "$value": "{Extended Colors.Dataviz.On Yellow}"
+          },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Yellow Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Yellow Variant}"
           },
           "Dataviz Container": {
             "$scopes": [
@@ -394,7 +150,7 @@
             "$value": "{Extended Colors.Dataviz.On Yellow Container Variant}"
           }
         },
-        "Gray": {
+        "Orange": {
           "Dataviz": {
             "$scopes": [
               "ALL_SCOPES"
@@ -402,7 +158,7 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Gray}"
+            "$value": "{Extended Colors.Dataviz.Orange}"
           },
           "On Dataviz": {
             "$scopes": [
@@ -411,7 +167,25 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Gray}"
+            "$value": "{Extended Colors.Dataviz.On Orange}"
+          },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Orange Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Orange Variant}"
           },
           "Dataviz Container": {
             "$scopes": [
@@ -420,7 +194,7 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Gray Container}"
+            "$value": "{Extended Colors.Dataviz.Orange Container}"
           },
           "On Dataviz Container": {
             "$scopes": [
@@ -429,7 +203,7 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Gray Container}"
+            "$value": "{Extended Colors.Dataviz.On Orange Container}"
           },
           "Dataviz Container Variant": {
             "$scopes": [
@@ -438,7 +212,7 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Gray Container Variant}"
+            "$value": "{Extended Colors.Dataviz.Orange Container Variant}"
           },
           "On Dataviz Container Variant": {
             "$scopes": [
@@ -447,7 +221,377 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Gray Container Variant}"
+            "$value": "{Extended Colors.Dataviz.On Orange Container Variant}"
+          }
+        },
+        "Magenta": {
+          "Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Magenta}"
+          },
+          "On Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Magenta}"
+          },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Magenta Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Magenta Variant}"
+          },
+          "Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Magenta Container}"
+          },
+          "On Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Magenta Container}"
+          },
+          "Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Magenta Container Variant}"
+          },
+          "On Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Magenta Container Variant}"
+          }
+        },
+        "Purple": {
+          "Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Purple}"
+          },
+          "On Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Purple}"
+          },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Purple Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Purple Variant}"
+          },
+          "Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Purple Container}"
+          },
+          "On Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Purple Container}"
+          },
+          "Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Purple Container Variant}"
+          },
+          "On Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Purple Container Variant}"
+          }
+        },
+        "Blue": {
+          "Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Blue}"
+          },
+          "On Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Blue}"
+          },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Blue Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Blue Variant}"
+          },
+          "Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Blue Container}"
+          },
+          "On Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Blue Container}"
+          },
+          "Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Blue Container Variant}"
+          },
+          "On Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Blue Container Variant}"
+          }
+        },
+        "Cyan": {
+          "Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Cyan}"
+          },
+          "On Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Cyan}"
+          },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Cyan Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Cyan Variant}"
+          },
+          "Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Cyan Container}"
+          },
+          "On Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Cyan Container}"
+          },
+          "Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Cyan Container Variant}"
+          },
+          "On Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Cyan Container Variant}"
+          }
+        },
+        "Emerald": {
+          "Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Emerald}"
+          },
+          "On Dataviz": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Emerald}"
+          },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Emerald Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Emerald Variant}"
+          },
+          "Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Emerald Container}"
+          },
+          "On Dataviz Container": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Emerald Container}"
+          },
+          "Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Emerald Container Variant}"
+          },
+          "On Dataviz Container Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Emerald Container Variant}"
           }
         },
         "Brown": {
@@ -468,6 +612,24 @@
             "$libraryName": "",
             "$collectionName": "Theme",
             "$value": "{Extended Colors.Dataviz.On Brown}"
+          },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Brown Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Brown Variant}"
           },
           "Dataviz Container": {
             "$scopes": [
@@ -506,7 +668,7 @@
             "$value": "{Extended Colors.Dataviz.On Brown Container Variant}"
           }
         },
-        "Magenta": {
+        "Gray": {
           "Dataviz": {
             "$scopes": [
               "ALL_SCOPES"
@@ -514,7 +676,7 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Magenta}"
+            "$value": "{Extended Colors.Dataviz.Gray}"
           },
           "On Dataviz": {
             "$scopes": [
@@ -523,7 +685,25 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Magenta}"
+            "$value": "{Extended Colors.Dataviz.On Gray}"
+          },
+          "Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.Gray Variant}"
+          },
+          "On Dataviz Variant": {
+            "$scopes": [
+              "ALL_SCOPES"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Theme",
+            "$value": "{Extended Colors.Dataviz.On Gray Variant}"
           },
           "Dataviz Container": {
             "$scopes": [
@@ -532,7 +712,7 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Magenta Container}"
+            "$value": "{Extended Colors.Dataviz.Gray Container}"
           },
           "On Dataviz Container": {
             "$scopes": [
@@ -541,7 +721,7 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Magenta Container}"
+            "$value": "{Extended Colors.Dataviz.On Gray Container}"
           },
           "Dataviz Container Variant": {
             "$scopes": [
@@ -550,7 +730,7 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.Magenta Container Variant}"
+            "$value": "{Extended Colors.Dataviz.Gray Container Variant}"
           },
           "On Dataviz Container Variant": {
             "$scopes": [
@@ -559,7 +739,7 @@
             "$type": "color",
             "$libraryName": "",
             "$collectionName": "Theme",
-            "$value": "{Extended Colors.Dataviz.On Magenta Container Variant}"
+            "$value": "{Extended Colors.Dataviz.On Gray Container Variant}"
           }
         }
       }
@@ -569,7 +749,7 @@
     "Primitives": {
       "modes": {
         "Value": {
-          "Red": {
+          "Yellow": {
             "0": {
               "$hiddenFromPublishing": true,
               "$type": "color",
@@ -578,82 +758,82 @@
             "5": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#2c0005"
+              "$value": "#171000"
             },
             "10": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#40000a"
+              "$value": "#231b00"
             },
             "15": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#54000f"
+              "$value": "#2f2500"
             },
             "20": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#680016"
+              "$value": "#3c2f00"
             },
             "25": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#7d001c"
+              "$value": "#493a00"
             },
             "30": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#920022"
+              "$value": "#564500"
             },
             "35": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#a80029"
+              "$value": "#645000"
             },
             "40": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#bf0030"
+              "$value": "#725c00"
             },
             "45": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#d40a38"
+              "$value": "#816800"
             },
             "50": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#e72143"
+              "$value": "#907400"
             },
             "60": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ff5261"
+              "$value": "#ae8d00"
             },
             "70": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ff888c"
+              "$value": "#cda700"
             },
             "80": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ffb3b3"
+              "$value": "#eec206"
             },
             "90": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ffdad9"
+              "$value": "#ffe082"
             },
             "95": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ffedec"
+              "$value": "#fff0ca"
             },
             "98": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#fff8f7"
+              "$value": "#fff8f0"
             },
             "99": {
               "$hiddenFromPublishing": true,
@@ -763,307 +943,96 @@
               "$value": "#ffffff"
             }
           },
-          "Gray": {
+          "Coral": {
             "0": {
               "$hiddenFromPublishing": true,
               "$type": "color",
               "$value": "#000000"
             },
-            "2": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000816"
-            },
-            "4": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000f21"
-            },
             "5": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#001126"
-            },
-            "6": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#01142a"
+              "$value": "#270600"
             },
             "10": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#081c32"
-            },
-            "11": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#0a1e34"
-            },
-            "12": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#0d2036"
+              "$value": "#390b00"
             },
             "15": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#172237"
-            },
-            "16": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#16293f"
-            },
-            "17": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#182b41"
-            },
-            "18": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#1b2d44"
+              "$value": "#4b1200"
             },
             "20": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#1f3148"
-            },
-            "21": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#21344b"
-            },
-            "22": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#24364d"
-            },
-            "23": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#26384f"
-            },
-            "24": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#283a52"
+              "$value": "#5d1800"
             },
             "25": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#2a3c54"
-            },
-            "26": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#2d3f56"
-            },
-            "29": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#34465d"
+              "$value": "#701f00"
             },
             "30": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#364860"
-            },
-            "31": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#384a62"
-            },
-            "34": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#3f516a"
+              "$value": "#842600"
             },
             "35": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#42546c"
+              "$value": "#982d00"
             },
             "40": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#4e6079"
+              "$value": "#ac3400"
             },
-            "46": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
+            "45": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#5c6e88"
+              "$value": "#c13b00"
             },
             "50": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#667892"
+              "$value": "#d74300"
             },
             "60": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#8092ad"
+              "$value": "#ff5713"
             },
             "70": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#95abc5"
-            },
-            "72": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#9fb2ce"
-            },
-            "75": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#a8bad7"
-            },
-            "79": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#b2c5e2"
+              "$value": "#ff8b65"
             },
             "80": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#b5c8e5"
-            },
-            "84": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#c0d3f0"
-            },
-            "85": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#c3d6f3"
-            },
-            "87": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#c9dbf9"
-            },
-            "88": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#cbdefc"
+              "$value": "#ffb59d"
             },
             "90": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#d3e4ff"
-            },
-            "92": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#dce9ff"
-            },
-            "94": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#e6eeff"
+              "$value": "#ffdbd0"
             },
             "95": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#eaf1ff"
-            },
-            "96": {
-              "$scopes": [
-                "ALL_SCOPES"
-              ],
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#eff4ff"
+              "$value": "#ffede8"
             },
             "98": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#f8f9ff"
+              "$value": "#fff8f6"
             },
             "99": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#fdfdfe"
+              "$value": "#fffbff"
             },
             "100": {
               "$hiddenFromPublishing": true,
@@ -1071,7 +1040,7 @@
               "$value": "#ffffff"
             }
           },
-          "Blue": {
+          "Red": {
             "0": {
               "$hiddenFromPublishing": true,
               "$type": "color",
@@ -1080,184 +1049,87 @@
             "5": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#001225"
+              "$value": "#2c0005"
             },
             "10": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#001c37"
+              "$value": "#40000a"
             },
             "15": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#002748"
+              "$value": "#54000f"
             },
             "20": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#003259"
+              "$value": "#680016"
             },
             "25": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#003d6b"
+              "$value": "#7d001c"
             },
             "30": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#00497e"
+              "$value": "#920022"
             },
             "35": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#005592"
+              "$value": "#a80029"
             },
             "40": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#0061a5"
+              "$value": "#bf0030"
             },
             "45": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#006dba"
+              "$value": "#d40a38"
             },
             "50": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#007ace"
+              "$value": "#e72143"
             },
             "60": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#0094f9"
+              "$value": "#ff5261"
             },
             "70": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#66afff"
+              "$value": "#ff888c"
             },
             "80": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#a0caff"
+              "$value": "#ffb3b3"
             },
             "90": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#d2e4ff"
+              "$value": "#ffdad9"
             },
             "95": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#eaf1ff"
+              "$value": "#ffedec"
             },
             "98": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#f8f9ff"
+              "$value": "#fff8f7"
             },
             "99": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#fdfcff"
-            },
-            "100": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffffff"
-            }
-          },
-          "Emerald": {
-            "0": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000000"
-            },
-            "5": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#001507"
-            },
-            "10": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00210f"
-            },
-            "15": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#002d16"
-            },
-            "20": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00391d"
-            },
-            "25": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#004524"
-            },
-            "30": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00522c"
-            },
-            "35": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#005f34"
-            },
-            "40": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#006d3d"
-            },
-            "45": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#007b45"
-            },
-            "50": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#198850"
-            },
-            "60": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#3ca368"
-            },
-            "70": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#5abe80"
-            },
-            "80": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#76db9a"
-            },
-            "90": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#92f8b4"
-            },
-            "95": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#c2ffd1"
-            },
-            "98": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#e9ffeb"
-            },
-            "99": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#f5fff4"
+              "$value": "#fffbff"
             },
             "100": {
               "$hiddenFromPublishing": true,
@@ -1362,7 +1234,7 @@
               "$value": "#ffffff"
             }
           },
-          "Lime": {
+          "Magenta": {
             "0": {
               "$hiddenFromPublishing": true,
               "$type": "color",
@@ -1371,179 +1243,82 @@
             "5": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#00150b"
+              "$value": "#270024"
             },
             "10": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#002113"
+              "$value": "#390036"
             },
             "15": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#002c1b"
+              "$value": "#4a0047"
             },
             "20": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#003824"
+              "$value": "#5c0058"
             },
             "25": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#00452c"
+              "$value": "#6f006a"
             },
             "30": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#005235"
+              "$value": "#82007d"
             },
             "35": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#005f3f"
+              "$value": "#960090"
             },
             "40": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#006c48"
+              "$value": "#aa00a3"
             },
             "45": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#007a52"
+              "$value": "#bd10b5"
             },
             "50": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#0d885c"
+              "$value": "#cd28c3"
             },
             "60": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#37a375"
+              "$value": "#ec4adf"
             },
             "70": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#56be8e"
+              "$value": "#ff77ef"
             },
             "80": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#73daa8"
+              "$value": "#ffabef"
             },
             "90": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#8ff7c3"
+              "$value": "#ffd7f3"
             },
             "95": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#bfffda"
+              "$value": "#ffebf7"
             },
             "98": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#e8ffef"
-            },
-            "99": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#f4fff6"
-            },
-            "100": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffffff"
-            }
-          },
-          "Indigo": {
-            "0": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000000"
-            },
-            "5": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000743"
-            },
-            "10": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000d5f"
-            },
-            "15": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00147a"
-            },
-            "20": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#001b96"
-            },
-            "25": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#0022b3"
-            },
-            "30": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#1832bf"
-            },
-            "35": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#2a40cb"
-            },
-            "40": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#394ed7"
-            },
-            "45": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#475ce4"
-            },
-            "50": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#5469f1"
-            },
-            "60": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#7486ff"
-            },
-            "70": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#98a5ff"
-            },
-            "80": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#bbc3ff"
-            },
-            "90": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#dfe0ff"
-            },
-            "95": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#f0efff"
-            },
-            "98": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#fbf8ff"
+              "$value": "#fff7f9"
             },
             "99": {
               "$hiddenFromPublishing": true,
@@ -1653,7 +1428,7 @@
               "$value": "#ffffff"
             }
           },
-          "Yellow": {
+          "Indigo": {
             "0": {
               "$hiddenFromPublishing": true,
               "$type": "color",
@@ -1662,669 +1437,87 @@
             "5": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#171000"
+              "$value": "#000743"
             },
             "10": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#231b00"
+              "$value": "#000d5f"
             },
             "15": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#2f2500"
+              "$value": "#00147a"
             },
             "20": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#3c2f00"
+              "$value": "#001b96"
             },
             "25": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#493a00"
+              "$value": "#0022b3"
             },
             "30": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#564500"
+              "$value": "#1832bf"
             },
             "35": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#645000"
+              "$value": "#2a40cb"
             },
             "40": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#725c00"
+              "$value": "#394ed7"
             },
             "45": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#816800"
+              "$value": "#475ce4"
             },
             "50": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#907400"
+              "$value": "#5469f1"
             },
             "60": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ae8d00"
+              "$value": "#7486ff"
             },
             "70": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#cda700"
+              "$value": "#98a5ff"
             },
             "80": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#eec206"
+              "$value": "#bbc3ff"
             },
             "90": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ffe082"
+              "$value": "#dfe0ff"
             },
             "95": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#fff0ca"
+              "$value": "#f0efff"
             },
             "98": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#fff8f0"
+              "$value": "#fbf8ff"
             },
             "99": {
               "$hiddenFromPublishing": true,
               "$type": "color",
               "$value": "#fffbff"
-            },
-            "100": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffffff"
-            }
-          },
-          "Brown": {
-            "0": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000000"
-            },
-            "5": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#200b00"
-            },
-            "10": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#301400"
-            },
-            "15": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#3f1d00"
-            },
-            "20": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#4f2500"
-            },
-            "25": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#5f2e00"
-            },
-            "30": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#703800"
-            },
-            "35": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#7e430b"
-            },
-            "40": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#8d4e18"
-            },
-            "45": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#9c5a23"
-            },
-            "50": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ab662e"
-            },
-            "60": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#c97f45"
-            },
-            "70": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#e8995c"
-            },
-            "80": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffb782"
-            },
-            "90": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffdcc5"
-            },
-            "95": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffede3"
-            },
-            "98": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#fff8f5"
-            },
-            "99": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#fffbff"
-            },
-            "100": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffffff"
-            }
-          },
-          "Citrus": {
-            "0": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000000"
-            },
-            "5": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#0b1400"
-            },
-            "10": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#131f00"
-            },
-            "15": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#1c2a00"
-            },
-            "20": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#243600"
-            },
-            "25": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#2d4200"
-            },
-            "30": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#364e00"
-            },
-            "35": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#405b00"
-            },
-            "40": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#496800"
-            },
-            "45": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#547509"
-            },
-            "50": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#608219"
-            },
-            "60": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#799c33"
-            },
-            "70": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#92b84b"
-            },
-            "80": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#add463"
-            },
-            "90": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#c8f07c"
-            },
-            "95": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#d6ff89"
-            },
-            "98": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#f1ffd1"
-            },
-            "99": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#f9ffe6"
-            },
-            "100": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffffff"
-            }
-          },
-          "Magenta": {
-            "0": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000000"
-            },
-            "5": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#270024"
-            },
-            "10": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#390036"
-            },
-            "15": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#4a0047"
-            },
-            "20": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#5c0058"
-            },
-            "25": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#6f006a"
-            },
-            "30": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#82007d"
-            },
-            "35": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#960090"
-            },
-            "40": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#aa00a3"
-            },
-            "45": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#bd10b5"
-            },
-            "50": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#cd28c3"
-            },
-            "60": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ec4adf"
-            },
-            "70": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ff77ef"
-            },
-            "80": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffabef"
-            },
-            "90": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffd7f3"
-            },
-            "95": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffebf7"
-            },
-            "98": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#fff7f9"
-            },
-            "99": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#fffbff"
-            },
-            "100": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffffff"
-            }
-          },
-          "Aqua": {
-            "0": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000000"
-            },
-            "5": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00131d"
-            },
-            "10": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#001e2c"
-            },
-            "15": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00293a"
-            },
-            "20": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#003548"
-            },
-            "25": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#004058"
-            },
-            "30": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#004d67"
-            },
-            "35": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#005978"
-            },
-            "40": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#006688"
-            },
-            "45": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#007399"
-            },
-            "50": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#0080aa"
-            },
-            "60": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#2d9bc9"
-            },
-            "70": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#51b6e5"
-            },
-            "80": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#76d1ff"
-            },
-            "90": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#c2e8ff"
-            },
-            "95": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#e2f3ff"
-            },
-            "98": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#f5faff"
-            },
-            "99": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#fbfcff"
-            },
-            "100": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffffff"
-            }
-          },
-          "Ocean": {
-            "0": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000000"
-            },
-            "5": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00102d"
-            },
-            "10": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#001a41"
-            },
-            "15": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#002454"
-            },
-            "20": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#002e68"
-            },
-            "25": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00397d"
-            },
-            "30": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#004493"
-            },
-            "35": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#004fa9"
-            },
-            "40": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#005bc0"
-            },
-            "45": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#0067d7"
-            },
-            "50": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#0873ee"
-            },
-            "60": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#4a8eff"
-            },
-            "70": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#7fabff"
-            },
-            "80": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#adc6ff"
-            },
-            "90": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#d8e2ff"
-            },
-            "95": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#edf0ff"
-            },
-            "98": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#f9f9ff"
-            },
-            "99": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#fefbff"
-            },
-            "100": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#ffffff"
-            }
-          },
-          "Cyan": {
-            "0": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#000000"
-            },
-            "5": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00131e"
-            },
-            "10": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#001e2d"
-            },
-            "15": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00293b"
-            },
-            "20": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00344a"
-            },
-            "25": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00405a"
-            },
-            "30": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#004c6a"
-            },
-            "35": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00597a"
-            },
-            "40": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00658b"
-            },
-            "45": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#00729d"
-            },
-            "50": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#0080ae"
-            },
-            "60": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#009bd3"
-            },
-            "70": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#3eb6ef"
-            },
-            "80": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#7ed0ff"
-            },
-            "90": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#c5e7ff"
-            },
-            "95": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#e3f3ff"
-            },
-            "98": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#f5faff"
-            },
-            "99": {
-              "$hiddenFromPublishing": true,
-              "$type": "color",
-              "$value": "#fbfcff"
             },
             "100": {
               "$hiddenFromPublishing": true,
@@ -2429,7 +1622,7 @@
               "$value": "#ffffff"
             }
           },
-          "Coral": {
+          "Ocean": {
             "0": {
               "$hiddenFromPublishing": true,
               "$type": "color",
@@ -2438,82 +1631,761 @@
             "5": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#270600"
+              "$value": "#00102d"
             },
             "10": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#390b00"
+              "$value": "#001a41"
             },
             "15": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#4b1200"
+              "$value": "#002454"
             },
             "20": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#5d1800"
+              "$value": "#002e68"
             },
             "25": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#701f00"
+              "$value": "#00397d"
             },
             "30": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#842600"
+              "$value": "#004493"
             },
             "35": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#982d00"
+              "$value": "#004fa9"
             },
             "40": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ac3400"
+              "$value": "#005bc0"
             },
             "45": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#c13b00"
+              "$value": "#0067d7"
             },
             "50": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#d74300"
+              "$value": "#0873ee"
             },
             "60": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ff5713"
+              "$value": "#4a8eff"
             },
             "70": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ff8b65"
+              "$value": "#7fabff"
             },
             "80": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ffb59d"
+              "$value": "#adc6ff"
             },
             "90": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ffdbd0"
+              "$value": "#d8e2ff"
             },
             "95": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#ffede8"
+              "$value": "#edf0ff"
             },
             "98": {
               "$hiddenFromPublishing": true,
               "$type": "color",
-              "$value": "#fff8f6"
+              "$value": "#f9f9ff"
+            },
+            "99": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#fefbff"
+            },
+            "100": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffffff"
+            }
+          },
+          "Blue": {
+            "0": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#000000"
+            },
+            "5": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#001225"
+            },
+            "10": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#001c37"
+            },
+            "15": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#002748"
+            },
+            "20": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#003259"
+            },
+            "25": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#003d6b"
+            },
+            "30": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00497e"
+            },
+            "35": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#005592"
+            },
+            "40": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#0061a5"
+            },
+            "45": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#006dba"
+            },
+            "50": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#007ace"
+            },
+            "60": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#0094f9"
+            },
+            "70": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#66afff"
+            },
+            "80": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#a0caff"
+            },
+            "90": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#d2e4ff"
+            },
+            "95": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#eaf1ff"
+            },
+            "98": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#f8f9ff"
+            },
+            "99": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#fdfcff"
+            },
+            "100": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffffff"
+            }
+          },
+          "Cyan": {
+            "0": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#000000"
+            },
+            "5": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00131d"
+            },
+            "10": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#001e2c"
+            },
+            "15": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00293a"
+            },
+            "20": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#003548"
+            },
+            "25": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#004058"
+            },
+            "30": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#004d67"
+            },
+            "35": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#005978"
+            },
+            "40": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#006688"
+            },
+            "45": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#007399"
+            },
+            "50": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#0080aa"
+            },
+            "60": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#2d9bc9"
+            },
+            "70": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#51b6e5"
+            },
+            "80": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#76d1ff"
+            },
+            "90": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#c2e8ff"
+            },
+            "95": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#e2f3ff"
+            },
+            "98": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#f5faff"
+            },
+            "99": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#fbfcff"
+            },
+            "100": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffffff"
+            }
+          },
+          "Aqua": {
+            "0": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#000000"
+            },
+            "5": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00131e"
+            },
+            "10": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#001e2d"
+            },
+            "15": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00293b"
+            },
+            "20": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00344a"
+            },
+            "25": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00405a"
+            },
+            "30": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#004c6a"
+            },
+            "35": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00597a"
+            },
+            "40": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00658b"
+            },
+            "45": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00729d"
+            },
+            "50": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#0080ae"
+            },
+            "60": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#009bd3"
+            },
+            "70": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#3eb6ef"
+            },
+            "80": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#7ed0ff"
+            },
+            "90": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#c5e7ff"
+            },
+            "95": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#e3f3ff"
+            },
+            "98": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#f5faff"
+            },
+            "99": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#fbfcff"
+            },
+            "100": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffffff"
+            }
+          },
+          "Emerald": {
+            "0": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#000000"
+            },
+            "5": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#001507"
+            },
+            "10": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00210f"
+            },
+            "15": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#002d16"
+            },
+            "20": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00391d"
+            },
+            "25": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#004524"
+            },
+            "30": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00522c"
+            },
+            "35": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#005f34"
+            },
+            "40": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#006d3d"
+            },
+            "45": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#007b45"
+            },
+            "50": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#198850"
+            },
+            "60": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#3ca368"
+            },
+            "70": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#5abe80"
+            },
+            "80": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#76db9a"
+            },
+            "90": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#92f8b4"
+            },
+            "95": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#c2ffd1"
+            },
+            "98": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#e9ffeb"
+            },
+            "99": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#f5fff4"
+            },
+            "100": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffffff"
+            }
+          },
+          "Lime": {
+            "0": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#000000"
+            },
+            "5": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00150b"
+            },
+            "10": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#002113"
+            },
+            "15": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#002c1b"
+            },
+            "20": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#003824"
+            },
+            "25": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#00452c"
+            },
+            "30": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#005235"
+            },
+            "35": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#005f3f"
+            },
+            "40": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#006c48"
+            },
+            "45": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#007a52"
+            },
+            "50": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#0d885c"
+            },
+            "60": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#37a375"
+            },
+            "70": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#56be8e"
+            },
+            "80": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#73daa8"
+            },
+            "90": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#8ff7c3"
+            },
+            "95": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#bfffda"
+            },
+            "98": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#e8ffef"
+            },
+            "99": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#f4fff6"
+            },
+            "100": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffffff"
+            }
+          },
+          "Citrus": {
+            "0": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#000000"
+            },
+            "5": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#0b1400"
+            },
+            "10": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#131f00"
+            },
+            "15": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#1c2a00"
+            },
+            "20": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#243600"
+            },
+            "25": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#2d4200"
+            },
+            "30": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#364e00"
+            },
+            "35": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#405b00"
+            },
+            "40": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#496800"
+            },
+            "45": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#547509"
+            },
+            "50": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#608219"
+            },
+            "60": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#799c33"
+            },
+            "70": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#92b84b"
+            },
+            "80": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#add463"
+            },
+            "90": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#c8f07c"
+            },
+            "95": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#d6ff89"
+            },
+            "98": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#f1ffd1"
+            },
+            "99": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#f9ffe6"
+            },
+            "100": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffffff"
+            }
+          },
+          "Brown": {
+            "0": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#000000"
+            },
+            "5": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#200b00"
+            },
+            "10": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#301400"
+            },
+            "15": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#3f1d00"
+            },
+            "20": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#4f2500"
+            },
+            "25": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#5f2e00"
+            },
+            "30": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#703800"
+            },
+            "35": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#7e430b"
+            },
+            "40": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#8d4e18"
+            },
+            "45": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#9c5a23"
+            },
+            "50": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ab662e"
+            },
+            "60": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#c97f45"
+            },
+            "70": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#e8995c"
+            },
+            "80": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffb782"
+            },
+            "90": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffdcc5"
+            },
+            "95": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffede3"
+            },
+            "98": {
+              "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#fff8f5"
             },
             "99": {
               "$hiddenFromPublishing": true,
@@ -2522,6 +2394,188 @@
             },
             "100": {
               "$hiddenFromPublishing": true,
+              "$type": "color",
+              "$value": "#ffffff"
+            }
+          },
+          "Gray": {
+            "0": {
+              "$type": "color",
+              "$value": "#000000"
+            },
+            "2": {
+              "$type": "color",
+              "$value": "#000816"
+            },
+            "4": {
+              "$type": "color",
+              "$value": "#000f21"
+            },
+            "5": {
+              "$type": "color",
+              "$value": "#001126"
+            },
+            "6": {
+              "$type": "color",
+              "$value": "#01142a"
+            },
+            "10": {
+              "$type": "color",
+              "$value": "#081c32"
+            },
+            "11": {
+              "$type": "color",
+              "$value": "#0a1e34"
+            },
+            "12": {
+              "$type": "color",
+              "$value": "#0d2036"
+            },
+            "15": {
+              "$type": "color",
+              "$value": "#172237"
+            },
+            "16": {
+              "$type": "color",
+              "$value": "#16293f"
+            },
+            "17": {
+              "$type": "color",
+              "$value": "#182b41"
+            },
+            "18": {
+              "$type": "color",
+              "$value": "#1b2d44"
+            },
+            "20": {
+              "$type": "color",
+              "$value": "#1f3148"
+            },
+            "21": {
+              "$type": "color",
+              "$value": "#21344b"
+            },
+            "22": {
+              "$type": "color",
+              "$value": "#24364d"
+            },
+            "23": {
+              "$type": "color",
+              "$value": "#26384f"
+            },
+            "24": {
+              "$type": "color",
+              "$value": "#283a52"
+            },
+            "25": {
+              "$type": "color",
+              "$value": "#2a3c54"
+            },
+            "26": {
+              "$type": "color",
+              "$value": "#2d3f56"
+            },
+            "29": {
+              "$type": "color",
+              "$value": "#34465d"
+            },
+            "30": {
+              "$type": "color",
+              "$value": "#364860"
+            },
+            "31": {
+              "$type": "color",
+              "$value": "#384a62"
+            },
+            "34": {
+              "$type": "color",
+              "$value": "#3f516a"
+            },
+            "35": {
+              "$type": "color",
+              "$value": "#42546c"
+            },
+            "40": {
+              "$type": "color",
+              "$value": "#4e6079"
+            },
+            "46": {
+              "$type": "color",
+              "$value": "#5c6e88"
+            },
+            "50": {
+              "$type": "color",
+              "$value": "#667892"
+            },
+            "60": {
+              "$type": "color",
+              "$value": "#8092ad"
+            },
+            "70": {
+              "$type": "color",
+              "$value": "#95abc5"
+            },
+            "72": {
+              "$type": "color",
+              "$value": "#9fb2ce"
+            },
+            "75": {
+              "$type": "color",
+              "$value": "#a8bad7"
+            },
+            "79": {
+              "$type": "color",
+              "$value": "#b2c5e2"
+            },
+            "80": {
+              "$type": "color",
+              "$value": "#b5c8e5"
+            },
+            "84": {
+              "$type": "color",
+              "$value": "#c0d3f0"
+            },
+            "85": {
+              "$type": "color",
+              "$value": "#c3d6f3"
+            },
+            "87": {
+              "$type": "color",
+              "$value": "#c9dbf9"
+            },
+            "88": {
+              "$type": "color",
+              "$value": "#cbdefc"
+            },
+            "90": {
+              "$type": "color",
+              "$value": "#d3e4ff"
+            },
+            "92": {
+              "$type": "color",
+              "$value": "#dce9ff"
+            },
+            "94": {
+              "$type": "color",
+              "$value": "#e6eeff"
+            },
+            "95": {
+              "$type": "color",
+              "$value": "#eaf1ff"
+            },
+            "96": {
+              "$type": "color",
+              "$value": "#eff4ff"
+            },
+            "98": {
+              "$type": "color",
+              "$value": "#f8f9ff"
+            },
+            "99": {
+              "$type": "color",
+              "$value": "#fdfdfe"
+            },
+            "100": {
               "$type": "color",
               "$value": "#ffffff"
             }
@@ -2657,115 +2711,115 @@
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.0}"
+              "$value": "{Cyan.0}"
             },
             "5": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.5}"
+              "$value": "{Cyan.5}"
             },
             "10": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.10}"
+              "$value": "{Cyan.10}"
             },
             "15": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.15}"
+              "$value": "{Cyan.15}"
             },
             "20": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.20}"
+              "$value": "{Cyan.20}"
             },
             "25": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.25}"
+              "$value": "{Cyan.25}"
             },
             "30": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.30}"
+              "$value": "{Cyan.30}"
             },
             "35": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.35}"
+              "$value": "{Cyan.35}"
             },
             "40": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.40}"
+              "$value": "{Cyan.40}"
             },
             "45": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.45}"
+              "$value": "{Cyan.45}"
             },
             "50": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.50}"
+              "$value": "{Cyan.50}"
             },
             "60": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.60}"
+              "$value": "{Cyan.60}"
             },
             "70": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.70}"
+              "$value": "{Cyan.70}"
             },
             "80": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.80}"
+              "$value": "{Cyan.80}"
             },
             "90": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.90}"
+              "$value": "{Cyan.90}"
             },
             "95": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.95}"
+              "$value": "{Cyan.95}"
             },
             "98": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.98}"
+              "$value": "{Cyan.98}"
             },
             "99": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.99}"
+              "$value": "{Cyan.99}"
             },
             "100": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Aqua.100}"
+              "$value": "{Cyan.100}"
             }
           }
         },
@@ -3011,115 +3065,115 @@
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.0}"
+              "$value": "{Aqua.0}"
             },
             "5": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.5}"
+              "$value": "{Aqua.5}"
             },
             "10": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.10}"
+              "$value": "{Aqua.10}"
             },
             "15": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.15}"
+              "$value": "{Aqua.15}"
             },
             "20": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.20}"
+              "$value": "{Aqua.20}"
             },
             "25": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.25}"
+              "$value": "{Aqua.25}"
             },
             "30": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.30}"
+              "$value": "{Aqua.30}"
             },
             "35": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.35}"
+              "$value": "{Aqua.35}"
             },
             "40": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.40}"
+              "$value": "{Aqua.40}"
             },
             "45": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.45}"
+              "$value": "{Aqua.45}"
             },
             "50": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.50}"
+              "$value": "{Aqua.50}"
             },
             "60": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.60}"
+              "$value": "{Aqua.60}"
             },
             "70": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.70}"
+              "$value": "{Aqua.70}"
             },
             "80": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.80}"
+              "$value": "{Aqua.80}"
             },
             "90": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.90}"
+              "$value": "{Aqua.90}"
             },
             "95": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.95}"
+              "$value": "{Aqua.95}"
             },
             "98": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.98}"
+              "$value": "{Aqua.98}"
             },
             "99": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.99}"
+              "$value": "{Aqua.99}"
             },
             "100": {
               "$type": "color",
               "$libraryName": "",
               "$collectionName": "Primitives",
-              "$value": "{Cyan.100}"
+              "$value": "{Aqua.100}"
             }
           }
         },
@@ -4323,6 +4377,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Pink.100}"
               },
+              "Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.70}"
+              },
+              "On Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.10}"
+              },
               "Pink Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -4364,6 +4432,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Blue.100}"
+              },
+              "Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.70}"
+              },
+              "On Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.10}"
               },
               "Blue Container": {
                 "$hiddenFromPublishing": true,
@@ -4407,6 +4489,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Emerald.100}"
               },
+              "Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.70}"
+              },
+              "On Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.10}"
+              },
               "Emerald Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -4448,6 +4544,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Orange.100}"
+              },
+              "Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.70}"
+              },
+              "On Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.10}"
               },
               "Orange Container": {
                 "$hiddenFromPublishing": true,
@@ -4491,6 +4601,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Indigo.100}"
               },
+              "Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.70}"
+              },
+              "On Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.10}"
+              },
               "Indigo Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -4532,6 +4656,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Purple.100}"
+              },
+              "Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.70}"
+              },
+              "On Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.10}"
               },
               "Purple Container": {
                 "$hiddenFromPublishing": true,
@@ -4575,6 +4713,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Yellow.100}"
               },
+              "Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.80}"
+              },
+              "On Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.10}"
+              },
               "Yellow Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -4616,6 +4768,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Gray.100}"
+              },
+              "Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.70}"
+              },
+              "On Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.10}"
               },
               "Gray Container": {
                 "$hiddenFromPublishing": true,
@@ -4659,6 +4825,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Brown.100}"
               },
+              "Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.70}"
+              },
+              "On Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.10}"
+              },
               "Brown Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -4700,6 +4880,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Citrus.100}"
+              },
+              "Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.80}"
+              },
+              "On Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.10}"
               },
               "Citrus Container": {
                 "$hiddenFromPublishing": true,
@@ -4743,6 +4937,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.100}"
               },
+              "Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.70}"
+              },
+              "On Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.10}"
+              },
               "Magenta Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -4770,6 +4978,62 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.40}"
+              },
+              "Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.40}"
+              },
+              "On Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.100}"
+              },
+              "Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.70}"
+              },
+              "On Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.10}"
+              },
+              "Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.90}"
+              },
+              "On Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.30}"
+              },
+              "Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.100}"
+              },
+              "On Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.40}"
               }
             }
           },
@@ -5945,6 +6209,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Pink.100}"
               },
+              "Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.70}"
+              },
+              "On Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.5}"
+              },
               "Pink Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -5986,6 +6264,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Blue.100}"
+              },
+              "Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.70}"
+              },
+              "On Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.5}"
               },
               "Blue Container": {
                 "$hiddenFromPublishing": true,
@@ -6029,6 +6321,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Emerald.100}"
               },
+              "Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.70}"
+              },
+              "On Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.5}"
+              },
               "Emerald Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -6070,6 +6376,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Orange.100}"
+              },
+              "Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.70}"
+              },
+              "On Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.5}"
               },
               "Orange Container": {
                 "$hiddenFromPublishing": true,
@@ -6113,6 +6433,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Indigo.100}"
               },
+              "Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.70}"
+              },
+              "On Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.5}"
+              },
               "Indigo Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -6154,6 +6488,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Purple.100}"
+              },
+              "Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.70}"
+              },
+              "On Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.5}"
               },
               "Purple Container": {
                 "$hiddenFromPublishing": true,
@@ -6197,6 +6545,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Yellow.100}"
               },
+              "Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.80}"
+              },
+              "On Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.5}"
+              },
               "Yellow Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -6238,6 +6600,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Gray.100}"
+              },
+              "Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.70}"
+              },
+              "On Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.5}"
               },
               "Gray Container": {
                 "$hiddenFromPublishing": true,
@@ -6281,6 +6657,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Brown.100}"
               },
+              "Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.70}"
+              },
+              "On Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.5}"
+              },
               "Brown Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -6322,6 +6712,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Citrus.100}"
+              },
+              "Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.80}"
+              },
+              "On Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.5}"
               },
               "Citrus Container": {
                 "$hiddenFromPublishing": true,
@@ -6365,6 +6769,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.100}"
               },
+              "Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.70}"
+              },
+              "On Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.5}"
+              },
               "Magenta Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -6392,6 +6810,62 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.25}"
+              },
+              "Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.25}"
+              },
+              "On Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.100}"
+              },
+              "Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.70}"
+              },
+              "On Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.5}"
+              },
+              "Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.45}"
+              },
+              "On Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.100}"
+              },
+              "Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.100}"
+              },
+              "On Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.25}"
               }
             }
           },
@@ -7567,6 +8041,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Pink.100}"
               },
+              "Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.70}"
+              },
+              "On Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.0}"
+              },
               "Pink Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -7608,6 +8096,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Blue.100}"
+              },
+              "Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.70}"
+              },
+              "On Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.0}"
               },
               "Blue Container": {
                 "$hiddenFromPublishing": true,
@@ -7651,6 +8153,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Emerald.100}"
               },
+              "Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.70}"
+              },
+              "On Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.0}"
+              },
               "Emerald Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -7692,6 +8208,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Orange.100}"
+              },
+              "Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.70}"
+              },
+              "On Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.0}"
               },
               "Orange Container": {
                 "$hiddenFromPublishing": true,
@@ -7735,6 +8265,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Indigo.100}"
               },
+              "Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.70}"
+              },
+              "On Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.0}"
+              },
               "Indigo Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -7776,6 +8320,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Purple.100}"
+              },
+              "Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.70}"
+              },
+              "On Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.0}"
               },
               "Purple Container": {
                 "$hiddenFromPublishing": true,
@@ -7819,6 +8377,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Yellow.100}"
               },
+              "Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.80}"
+              },
+              "On Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.0}"
+              },
               "Yellow Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -7860,6 +8432,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Gray.100}"
+              },
+              "Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.70}"
+              },
+              "On Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.0}"
               },
               "Gray Container": {
                 "$hiddenFromPublishing": true,
@@ -7903,6 +8489,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Brown.100}"
               },
+              "Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.70}"
+              },
+              "On Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.0}"
+              },
               "Brown Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -7944,6 +8544,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Citrus.100}"
+              },
+              "Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.80}"
+              },
+              "On Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.0}"
               },
               "Citrus Container": {
                 "$hiddenFromPublishing": true,
@@ -7987,6 +8601,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.100}"
               },
+              "Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.70}"
+              },
+              "On Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.0}"
+              },
               "Magenta Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -8014,6 +8642,62 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.20}"
+              },
+              "Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.20}"
+              },
+              "On Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.100}"
+              },
+              "Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.70}"
+              },
+              "On Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.0}"
+              },
+              "Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.30}"
+              },
+              "On Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.100}"
+              },
+              "Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.100}"
+              },
+              "On Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.20}"
               }
             }
           },
@@ -9189,6 +9873,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Pink.20}"
               },
+              "Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.70}"
+              },
+              "On Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.10}"
+              },
               "Pink Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -9230,6 +9928,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Blue.20}"
+              },
+              "Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.70}"
+              },
+              "On Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.10}"
               },
               "Blue Container": {
                 "$hiddenFromPublishing": true,
@@ -9273,6 +9985,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Emerald.20}"
               },
+              "Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.70}"
+              },
+              "On Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.10}"
+              },
               "Emerald Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -9314,6 +10040,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Orange.20}"
+              },
+              "Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.70}"
+              },
+              "On Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.10}"
               },
               "Orange Container": {
                 "$hiddenFromPublishing": true,
@@ -9357,6 +10097,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Indigo.20}"
               },
+              "Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.70}"
+              },
+              "On Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.10}"
+              },
               "Indigo Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -9398,6 +10152,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Purple.20}"
+              },
+              "Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.70}"
+              },
+              "On Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.10}"
               },
               "Purple Container": {
                 "$hiddenFromPublishing": true,
@@ -9441,6 +10209,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Yellow.20}"
               },
+              "Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.80}"
+              },
+              "On Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.10}"
+              },
               "Yellow Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -9482,6 +10264,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Gray.20}"
+              },
+              "Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.70}"
+              },
+              "On Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.10}"
               },
               "Gray Container": {
                 "$hiddenFromPublishing": true,
@@ -9525,6 +10321,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Brown.20}"
               },
+              "Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.70}"
+              },
+              "On Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.10}"
+              },
               "Brown Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -9566,6 +10376,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Citrus.20}"
+              },
+              "Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.80}"
+              },
+              "On Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.10}"
               },
               "Citrus Container": {
                 "$hiddenFromPublishing": true,
@@ -9609,6 +10433,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.20}"
               },
+              "Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.70}"
+              },
+              "On Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.10}"
+              },
               "Magenta Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -9636,6 +10474,62 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.80}"
+              },
+              "Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.80}"
+              },
+              "On Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.20}"
+              },
+              "Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.70}"
+              },
+              "On Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.10}"
+              },
+              "Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.30}"
+              },
+              "On Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.90}"
+              },
+              "Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.20}"
+              },
+              "On Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.80}"
               }
             }
           },
@@ -10811,6 +11705,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Pink.15}"
               },
+              "Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.70}"
+              },
+              "On Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.5}"
+              },
               "Pink Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -10852,6 +11760,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Blue.15}"
+              },
+              "Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.70}"
+              },
+              "On Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.5}"
               },
               "Blue Container": {
                 "$hiddenFromPublishing": true,
@@ -10895,6 +11817,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Emerald.15}"
               },
+              "Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.70}"
+              },
+              "On Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.5}"
+              },
               "Emerald Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -10936,6 +11872,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Orange.15}"
+              },
+              "Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.70}"
+              },
+              "On Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.5}"
               },
               "Orange Container": {
                 "$hiddenFromPublishing": true,
@@ -10979,6 +11929,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Indigo.15}"
               },
+              "Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.70}"
+              },
+              "On Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.5}"
+              },
               "Indigo Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -11020,6 +11984,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Purple.15}"
+              },
+              "Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.70}"
+              },
+              "On Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.5}"
               },
               "Purple Container": {
                 "$hiddenFromPublishing": true,
@@ -11063,6 +12041,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Yellow.15}"
               },
+              "Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.80}"
+              },
+              "On Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.5}"
+              },
               "Yellow Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -11104,6 +12096,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Gray.15}"
+              },
+              "Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.70}"
+              },
+              "On Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.5}"
               },
               "Gray Container": {
                 "$hiddenFromPublishing": true,
@@ -11147,6 +12153,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Brown.15}"
               },
+              "Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.70}"
+              },
+              "On Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.5}"
+              },
               "Brown Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -11188,6 +12208,20 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Citrus.15}"
+              },
+              "Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.80}"
+              },
+              "On Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.5}"
               },
               "Citrus Container": {
                 "$hiddenFromPublishing": true,
@@ -11231,6 +12265,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.15}"
               },
+              "Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.70}"
+              },
+              "On Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.5}"
+              },
               "Magenta Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -11258,6 +12306,62 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.90}"
+              },
+              "Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.90}"
+              },
+              "On Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.15}"
+              },
+              "Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.70}"
+              },
+              "On Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.5}"
+              },
+              "Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.60}"
+              },
+              "On Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.0}"
+              },
+              "Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.15}"
+              },
+              "On Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.90}"
               }
             }
           },
@@ -12433,6 +13537,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Pink.0}"
               },
+              "Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.70}"
+              },
+              "On Pink Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Pink.0}"
+              },
               "Pink Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -12469,6 +13587,20 @@
                 "$value": "{Blue.95}"
               },
               "On Blue": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.0}"
+              },
+              "Blue Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Blue.70}"
+              },
+              "On Blue Variant": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
                 "$libraryName": "",
@@ -12517,6 +13649,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Emerald.0}"
               },
+              "Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.70}"
+              },
+              "On Emerald Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Emerald.0}"
+              },
               "Emerald Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -12553,6 +13699,20 @@
                 "$value": "{Orange.95}"
               },
               "On Orange": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.0}"
+              },
+              "Orange Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Orange.70}"
+              },
+              "On Orange Variant": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
                 "$libraryName": "",
@@ -12601,6 +13761,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Indigo.0}"
               },
+              "Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.70}"
+              },
+              "On Indigo Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Indigo.0}"
+              },
               "Indigo Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -12637,6 +13811,20 @@
                 "$value": "{Purple.95}"
               },
               "On Purple": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.0}"
+              },
+              "Purple Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Purple.70}"
+              },
+              "On Purple Variant": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
                 "$libraryName": "",
@@ -12685,6 +13873,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Yellow.0}"
               },
+              "Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.80}"
+              },
+              "On Yellow Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Yellow.0}"
+              },
               "Yellow Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -12721,6 +13923,20 @@
                 "$value": "{Gray.95}"
               },
               "On Gray": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.0}"
+              },
+              "Gray Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Gray.70}"
+              },
+              "On Gray Variant": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
                 "$libraryName": "",
@@ -12769,6 +13985,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Brown.0}"
               },
+              "Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.70}"
+              },
+              "On Brown Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Brown.0}"
+              },
               "Brown Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -12805,6 +14035,20 @@
                 "$value": "{Citrus.95}"
               },
               "On Citrus": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.0}"
+              },
+              "Citrus Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Citrus.80}"
+              },
+              "On Citrus Variant": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
                 "$libraryName": "",
@@ -12853,6 +14097,20 @@
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.0}"
               },
+              "Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.70}"
+              },
+              "On Magenta Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Magenta.0}"
+              },
               "Magenta Container": {
                 "$hiddenFromPublishing": true,
                 "$type": "color",
@@ -12880,6 +14138,62 @@
                 "$libraryName": "",
                 "$collectionName": "Primitives",
                 "$value": "{Magenta.95}"
+              },
+              "Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.95}"
+              },
+              "On Cyan": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.0}"
+              },
+              "Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.70}"
+              },
+              "On Cyan Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.0}"
+              },
+              "Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.80}"
+              },
+              "On Cyan Container": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.5}"
+              },
+              "Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.0}"
+              },
+              "On Cyan Container Variant": {
+                "$hiddenFromPublishing": true,
+                "$type": "color",
+                "$libraryName": "",
+                "$collectionName": "Primitives",
+                "$value": "{Cyan.95}"
               }
             }
           },
