@@ -1,0 +1,10 @@
+/*
+  Do not edit directly, this file was auto-generated.
+*/
+
+package com.infomaniak.designsystem.primitivetokens
+
+import kotlin.time.Duration
+import kotlin.time.Duration.Companion.milliseconds
+
+val Delay0: Duration = 0.milliseconds
