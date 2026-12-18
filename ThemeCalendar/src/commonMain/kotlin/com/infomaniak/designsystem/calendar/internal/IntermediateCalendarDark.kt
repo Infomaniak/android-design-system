@@ -5,30 +5,34 @@
 package com.infomaniak.designsystem.calendar.internal
 
 import androidx.compose.ui.unit.Dp
+import kotlin.time.Duration
 import androidx.compose.ui.graphics.Shape
+import com.infomaniak.designsystem.core.model.Transition
 import com.infomaniak.designsystem.primitivetokens.*
 
 internal object IntermediateCalendarDark {
+  val DelayNone: Duration = Delay0
+  val DurationFast: Duration = Duration150
   /*
     Extra-small icon size for dense, inline iconography.
    */
-  val IconSizeXs: Dp = Scale16
+  val IconSizeXs: Dp = Dimension16
   /*
     Small icon size for compact UI icons.
    */
-  val IconSizeSm: Dp = Scale20
+  val IconSizeSm: Dp = Dimension20
   /*
     Medium (default) icon size for standard UI icons.
    */
-  val IconSizeMd: Dp = Scale24
+  val IconSizeMd: Dp = Dimension24
   /*
     Large icon size for emphasized or feature icons.
    */
-  val IconSizeLg: Dp = Scale32
+  val IconSizeLg: Dp = Dimension32
   /*
     Extra-large icon size for prominent display icons.
    */
-  val IconSizeXl: Dp = Scale40
+  val IconSizeXl: Dp = Dimension40
   /*
     Fully transparent; invisible element.
    */
@@ -102,6 +106,14 @@ internal object IntermediateCalendarDark {
    */
   val RadiusFull: Shape = Radius1000
   /*
+    Negative medium spacing for overlapping elements (e.g. stacked avatars).
+   */
+  val SpacingMinusMd: Dp = SpacingMinus8
+  /*
+    Negative small spacing for tightly overlapping elements (e.g. small stacked avatars).
+   */
+  val SpacingMinusSm: Dp = SpacingMinus6
+  /*
     No spacing; zero gap.
    */
   val SpacingNone: Dp = Spacing0
@@ -157,4 +169,9 @@ internal object IntermediateCalendarDark {
     8x-large spacing for the largest layout gaps.
    */
   val Spacing8xl: Dp = Spacing100
+  val TransitionFast: Transition = Transition(
+    duration = DurationFast,
+    delay = DelayNone,
+    timingFunction = TimingFunctionEaseIn,
+  )
 }
