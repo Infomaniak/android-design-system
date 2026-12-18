@@ -4,9 +4,12 @@
 
 package com.infomaniak.designsystem.core.defaultvalues.internal
 
+import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.graphics.Shape
+import com.infomaniak.designsystem.core.model.Transition
 import com.infomaniak.designsystem.primitivetokens.*
+import kotlin.time.Duration.Companion.milliseconds
 
 internal object IntermediateDefault {
   /*
@@ -157,4 +160,14 @@ internal object IntermediateDefault {
     8x-large spacing for the largest layout gaps.
    */
   val Spacing8xl: Dp = Spacing100
+  val slow = Transition(
+      duration = 300.milliseconds,
+      delay = 10.milliseconds,
+      timingFunction = CubicBezierEasing(0f, 0f, 0f, 0f),
+  )
+  val fast = Transition(
+      duration = 300.milliseconds,
+      delay = 10.milliseconds,
+      timingFunction = CubicBezierEasing(0f, 0f, 0f, 0f),
+  )
 }
