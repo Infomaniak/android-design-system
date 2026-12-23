@@ -16,7 +16,11 @@ internal fun CatalogTheme(content: @Composable () -> Unit) {
 
     SystemBarsAppearance(isDark = theme.isDark)
     CompositionLocalProvider(LocalEsdsTheme provides theme.values) {
-        MaterialTheme(colorScheme = theme.values.materialColorScheme, content = content)
+        MaterialTheme(
+            colorScheme = theme.values.materialColorScheme,
+            typography = theme.values.typography,
+            content = content,
+        )
     }
 }
 
